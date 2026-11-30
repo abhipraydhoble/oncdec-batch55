@@ -8,9 +8,8 @@
 2. Linux Booting Process
 3. Linux Directory Structure
 4. Basic Operational Commands
-5. Absolute and Relative Paths
-6. System Information Commands
-7. Hands-on Practice and Assignment
+5. System Information Commands
+6. Hands-on Practice and Assignment
 
 ## 1. Linux Architecture
 
