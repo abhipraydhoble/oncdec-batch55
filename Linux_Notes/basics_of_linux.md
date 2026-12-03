@@ -162,10 +162,128 @@ Linux uses a single directory hierarchy starting from `/` (main). Other disks an
 
 
 
-## Assignment Submission Guidelines
+#
 
-- Perform all tasks on your Linux machine.
-- Take screenshots of the command outputs.
-- Create a document containing the commands and their respective output screenshots.
-- Submit in PDF or Word format.
-- File naming convention: `YourName_Linux_Basics.pdf` or `YourName_Linux_Basics.docx`.
+## Linux vs Windows
+
+| Feature               | Linux                                | Windows                              |
+|-----------------------|---------------------------------------|---------------------------------------|
+| Interface             | CLI (Command Line Interface)         | GUI (Graphical User Interface)        |
+| Usability             | Difficult to use                     | Easy to use                           |
+| Source Code           | Open Source                          | Closed Source                         |
+| Licensing             | No Licensing Required                | Licensing Required                    |
+| Cost                  | Free                                 | Paid                                  |
+| Resource Usage        | Lightweight (Consumes Less Resources)| Heavy (Consumes More Resources)       |
+| Security              | More Secure                          | Less Secure                           |
+
+
+
+## 🧩 Different Types of Operating Systems
+
+- **Batch OS** – Executes batches of jobs with minimal or no user interaction.
+- **Time-Sharing OS** – Allows multiple users to share system resources simultaneously.
+- **Distributed OS** – Manages a group of independent computers as a single system.
+- **Embedded OS** – Designed to run on embedded systems like smartwatches or appliances.
+- **Real-Time OS** – Provides immediate response and is used in time-critical environments.
+- **Network OS** – Enables communication and resource sharing across a network.
+- **Mobile OS** – Optimized for mobile devices like smartphones and tablets.
+
+## 🖧 What is a Server?
+
+A **server** is a powerful computer or system that provides data, services, or resources to other computers (clients) over a network. Examples include web servers, file servers, and database servers.
+
+---
+
+## 🖥️ Desktop OS vs Server OS
+
+| Feature             | Desktop OS                          | Server OS                            |
+|---------------------|--------------------------------------|---------------------------------------|
+| **Purpose**         | Designed for personal daily use     | Designed to manage network resources  |
+| **Users**           | Typically one user at a time        | Supports multiple users simultaneously|
+| **Performance**     | Optimized for user interface & apps | Optimized for stability & performance |
+| **Uptime**          | Can afford restarts or downtime     | Requires high uptime (24/7)           |
+| **GUI**             | GUI-focused for easy use            | Often CLI-based for efficiency        |
+| **Examples**        | Windows 10/11, Ubuntu Desktop       | Windows Server, Ubuntu Server, CentOS |
+| **Security**        | Basic security                      | Advanced security and access control  |
+| **Price**           | Usually cheaper                     | Can be more expensive (licensed)      |
+
+
+
+
+
+
+
+## Linux Basic Commands:
+
+**shows username**
+````
+whoami
+````
+**shows hostname**
+````
+hostname
+````
+**shows present working dir**
+````
+pwd
+````
+**display os informaton**
+````
+cat /etc/os-release
+````
+**display kernel information**
+````
+uname -a
+````
+**display memory information**
+````
+free -h
+````
+**display disk information**
+````
+df -h
+````
+
+**list files and dir's**
+````
+ls
+````
+
+**change directory**
+````
+cd <dirname>
+````
+**back to previous dir**
+````
+cd ..
+````
+- check current shell
+````
+echo $SHELL
+````
+- exit the terminal
+```bash
+exit
+```
+- check live processes
+````
+top
+````
+- check CPU information
+```bash
+lscpu
+```
+- check disk/storage information
+````
+df -h
+````
+- list block devices
+```bash
+lsblk
+```
+- check size of file/dir
+````
+du -sh file/dirname
+````
+---
+
