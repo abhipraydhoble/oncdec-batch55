@@ -53,9 +53,8 @@
 5. Store the backup file inside `/backup`.
 6. Check the size of the compressed backup file.
 7. Compare the size of the original directory and the compressed backup.
-8. Display the contents of the archive without extracting it.
-9. Create a directory named `/restore`.
-10. Extract `avengers.tar.gz` inside `/restore`.
-11. Verify all extracted files and their permissions.
+8. Create a directory named `/restore`.
+9. Extract `avengers.tar.gz` inside `/restore`.
+10. Verify all extracted files and their permissions.
 
 ---
