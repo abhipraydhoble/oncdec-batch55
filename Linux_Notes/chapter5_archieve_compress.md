@@ -7,7 +7,7 @@ In Linux, archiving and compression are commonly used for taking backups, saving
 - Archiving is the process of combining multiple files and directories into a single file.
 - The resulting file is called an **archive**.
 - It makes storing, managing and transferring multiple files easier.
-- Archiving alone does not reduce the file size through compression.
+- Archiving alone does not reduce the file size.
 - Example: `tar` (Tape Archive).
 
 ## ${\color{red}\textbf{2. Compression}}$
