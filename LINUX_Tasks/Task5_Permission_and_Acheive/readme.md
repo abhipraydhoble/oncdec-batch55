@@ -1,4 +1,4 @@
-# $${\color{blue}\textbf{Linux Practical Assignment}}$$
+
 
 ## Task 1: File Permissions and Ownership
 
